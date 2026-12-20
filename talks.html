@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f7f8fa">
+<title>営業トーク例</title>
+<style>
+:root{
+  --bg:#f7f8fa;--paper:#fff;--ink:#18212b;--sub:#586574;--muted:#626e7b;
+  --line:#dfe4e9;--line-strong:#c7d0d9;--blue:#1c67ad;--blue-deep:#174f82;
+  --blue-soft:#eaf3fb;--orange:#d66a09;--orange-deep:#9b4803;--orange-soft:#fff2e5;
+  --shadow:0 12px 30px rgba(24,33,43,.07);--radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;font-size:15px;line-height:1.72}
+a{color:var(--blue-deep);text-underline-offset:3px}button,input,summary{font:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid rgba(28,103,173,.38);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:12px;top:-80px;background:var(--ink);color:#fff;padding:10px 14px;z-index:20}.skip:focus{top:12px}
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.topbar{background:rgba(255,255,255,.95);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(10px)}
+.topbar-inner{max-width:1240px;margin:auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:800;color:var(--ink);text-decoration:none}.page-nav{display:flex;gap:6px}.page-nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:700;color:var(--sub)}.page-nav a[aria-current="page"]{background:var(--blue-soft);color:var(--blue-deep)}
+.wrap{max-width:1240px;margin:auto;padding:34px 20px 58px}.eyebrow{margin:0 0 6px;color:var(--blue-deep);font-size:13px;font-weight:800;letter-spacing:.08em}h1{margin:0;font-size:clamp(28px,3.2vw,42px);line-height:1.22;letter-spacing:-.02em}.lead{margin:10px 0 0;color:var(--sub);max-width:760px}
+.notice{display:flex;gap:10px;align-items:flex-start;margin-top:18px;padding:12px 14px;background:var(--orange-soft);border:1px solid #f1c99f;border-radius:12px;color:#694a31;font-size:12px}.notice strong{color:var(--orange-deep);white-space:nowrap}
+.principles-box{margin:12px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}.principles-box>summary{min-height:52px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;font-weight:800}.principles-box>summary::-webkit-details-marker{display:none}.principles-box>summary::after{content:"確認する";font-size:12px;color:var(--blue-deep);background:var(--blue-soft);padding:6px 9px;border-radius:8px}.principles-box[open]>summary::after{content:"閉じる"}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 12px 12px}.principle{background:#fbfcfd;border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;grid-template-columns:30px 1fr;gap:10px}.principle b{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--blue-soft);color:var(--blue-deep)}.principle p{margin:0;font-size:13px;color:var(--sub)}.principle strong{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}.principle-sources{padding:0 14px 12px;color:var(--muted);font-size:11px}
+.toolbar{display:grid;grid-template-columns:minmax(220px,1fr) auto;gap:12px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px;position:sticky;top:66px;z-index:8;box-shadow:var(--shadow)}.search-wrap{position:relative}.search-wrap::before{content:"⌕";position:absolute;left:14px;top:8px;font-size:22px;color:var(--muted)}#search{width:100%;height:46px;border:1px solid var(--line-strong);border-radius:10px;padding:0 14px 0 42px;background:#fff;color:var(--ink)}.result{font-size:12px;color:var(--sub);padding:0 10px;white-space:nowrap}
+.scene-nav{display:flex;gap:8px;overflow:auto;padding:14px 0 4px;scrollbar-width:thin}.scene-nav a{flex:0 0 auto;min-height:44px;display:inline-flex;align-items:center;padding:7px 12px;border:1px solid var(--line);border-radius:99px;background:var(--paper);text-decoration:none;font-size:13px;font-weight:800;color:var(--sub)}.scene-nav a:hover{border-color:var(--blue);color:var(--blue-deep)}
+.process{display:grid;grid-template-columns:repeat(14,minmax(72px,1fr));gap:0;margin:18px 0 30px;padding:14px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow-x:auto}.process a{position:relative;min-width:72px;padding:34px 7px 7px;text-align:center;text-decoration:none;color:var(--sub);font-size:10px;line-height:1.35}.process a::before{content:attr(data-n);position:absolute;top:0;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:var(--blue-soft);color:var(--blue-deep);font-weight:900;font-size:11px;z-index:2}.process a:not(:last-child)::after{content:"";position:absolute;top:13px;left:calc(50% + 13px);right:calc(-50% + 13px);height:1px;background:var(--line-strong)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:34px 0 14px;padding-top:10px}.section-head h2{margin:0;font-size:23px}.section-head p{margin:0;color:var(--sub);font-size:13px}.talk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.talk-card{scroll-margin-top:150px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 8px 22px rgba(24,33,43,.045)}.talk-head{display:flex;align-items:flex-start;gap:11px}.talk-num{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--blue);color:#fff;font-weight:900}.talk-card h3{margin:2px 0 0;font-size:18px;line-height:1.35}.intent{margin:12px 0 0;padding:10px 12px;background:var(--blue-soft);border-radius:10px;color:var(--blue-deep);font-size:13px}.intent b{margin-right:6px}.script{position:relative;margin:12px 0 0;padding:13px 56px 13px 14px;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:10px;background:#fbfcfd}.script-label{display:block;color:var(--muted);font-size:11px;font-weight:800;margin-bottom:4px}.script p{margin:0;font-weight:700;line-height:1.65}.copy{position:absolute;right:7px;top:7px;border:0;background:#eef1f4;color:var(--sub);border-radius:8px;width:44px;height:44px;padding:0;font-size:10px;font-weight:800;white-space:nowrap}.copy.done{background:var(--blue-soft);color:var(--blue-deep)}
+.caution{margin:10px 0 0;color:var(--sub);font-size:12px}.caution b{color:var(--orange-deep)}.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}.source{display:inline-flex;align-items:center;min-height:26px;padding:3px 8px;border-radius:99px;background:#f0f2f4;color:var(--muted);font-size:11px;text-decoration:none}.source:hover{background:var(--blue-soft);color:var(--blue-deep)}
+.qa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.qa{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}.qa summary{min-height:62px;padding:12px 42px 12px 14px;display:flex;align-items:center;font-weight:800;cursor:pointer;list-style:none;position:relative}.qa summary::-webkit-details-marker{display:none}.qa summary::after{content:"＋";position:absolute;right:15px;color:var(--blue);font-size:20px}.qa[open] summary::after{content:"−"}.qa-body{padding:0 14px 14px;font-size:13px;color:var(--sub)}.qa-body p{margin:7px 0}.answer{color:var(--ink);font-weight:700}.qa .sources{margin-top:8px}
+.pay-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.pay-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:13px;color:var(--sub)}.pay-item strong{display:block;color:var(--ink);margin-bottom:4px}.pay-item .source{margin-top:8px}
+.before{margin-top:32px;border:1px solid #f1c99f;background:var(--orange-soft);border-radius:var(--radius);overflow:hidden}.before>summary{min-height:64px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;font-weight:900;color:var(--orange-deep)}.before>summary::-webkit-details-marker{display:none}.before>summary::after{content:"8項目を見る";font-size:12px;background:#fff;padding:6px 9px;border-radius:8px}.before[open]>summary::after{content:"閉じる"}.before-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:0 16px 16px}.before-item{background:rgba(255,255,255,.8);border:1px solid rgba(214,106,9,.24);border-radius:12px;padding:13px}.before-item strong{display:block;font-size:14px}.before-item p{margin:4px 0 0;color:#694a31;font-size:12px}.before-item .sources{margin-top:8px}.hidden{display:none!important}
+.empty{display:none;margin:20px 0;padding:22px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:14px;color:var(--sub)}.empty.show{display:block}.footnote{margin-top:26px;padding:14px 16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footnote p{margin:4px 0}
+@media(max-width:920px){.principles{grid-template-columns:repeat(2,1fr)}.qa-grid,.pay-list{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.topbar-inner{padding:8px 12px}.brand{font-size:14px}.page-nav a{padding:7px 9px;font-size:13px}.wrap{padding:20px 14px 44px}.lead{margin-top:6px;font-size:13px}.notice{display:block;margin-top:12px;padding:9px 11px}.notice strong{display:block;margin-bottom:2px}.principles,.talk-grid,.qa-grid,.pay-list,.before-grid{grid-template-columns:1fr}.toolbar{top:60px;grid-template-columns:1fr;padding:7px;margin-top:14px}.result{padding:0 6px 4px}.principles-box{margin-top:9px}.scene-nav{padding-top:9px}.process{margin-top:10px;margin-bottom:18px;padding:9px}.section-head{display:block;margin:20px 0 10px}.section-head p{margin-top:3px}.talk-card{padding:16px}}
+section[id],details[id]{scroll-margin-top:150px}
+@media(max-width:700px){.toolbar{position:static}.talk-card,section[id],details[id]{scroll-margin-top:72px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.topbar,.toolbar,.scene-nav,.copy,.skip{display:none}.wrap{padding:0}.talk-card,.qa,.pay-item{break-inside:avoid;box-shadow:none}.talk-grid{grid-template-columns:repeat(2,1fr)}body{background:#fff}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="topbar"><div class="topbar-inner"><a class="brand" href="talks.html">営業トークガイド</a><nav class="page-nav" aria-label="ページ切替"><a href="index.html">運営確認</a><a href="talks.html" aria-current="page">営業トーク例</a></nav></div></header>
+
+<main id="main" class="wrap">
+  <p class="eyebrow">考え方 → 言い方 → 注意</p>
+  <h1>営業トーク例</h1>
+  <p class="lead">録画で共有された話し方を、面談の場面順に整理しました。台本の丸読みではなく、相手の状況に合わせて使います。</p>
+  <div class="notice"><strong>例文について</strong><span>整文例は原文の引用ではありません。条件・数値は現行の契約書と正式資料を確認してください。</span></div>
+
+  <div class="toolbar" role="search"><div class="search-wrap"><label class="visually-hidden" for="search">ページ内検索</label><input id="search" type="search" placeholder="例：PC、発送、信販、開始日" autocomplete="off"></div><div class="result" id="result" aria-live="polite">全項目を表示中</div></div>
+  <div class="visually-hidden" id="copyStatus" aria-live="polite"></div>
+
+  <details class="principles-box">
+    <summary>営業全体の6原則</summary>
+    <section class="principles" aria-label="営業全体の6原則">
+      <div class="principle"><b>1</b><p><strong>文脈まで理解</strong>商品だけでなく企画の背景を自分の言葉で話す。不明点は面談前に確認。</p></div>
+      <div class="principle"><b>2</b><p><strong>熱量を合わせる</strong>視聴直後の相手に、淡々と資料を読むだけの案内をしない。</p></div>
+      <div class="principle"><b>3</b><p><strong>抽象から具体へ</strong>全体像で期待を作り、仕組みと実画面で理解を具体化。</p></div>
+      <div class="principle"><b>4</b><p><strong>一緒に進む意味</strong>数字だけで押さず、取り組む環境と支援の意味を伝える。</p></div>
+      <div class="principle"><b>5</b><p><strong>具体を隠さない</strong>費用・PC・開始日・発送・審査を聞かれたら、確認済みの範囲で回答。</p></div>
+      <div class="principle"><b>6</b><p><strong>ゴリ押ししない</strong>見送りにも丁寧に対応し、必要な情報を持ち帰ってもらう。</p></div>
+    </section>
+    <div class="principle-sources">根拠: S1 0:00–5:35、1:17:52–1:43:01 / S2 1:44:37–1:46:37 / S3 5:59–8:23、17:58–29:33、1:45:49–2:08:35</div>
+  </details>
+  <nav class="scene-nav" aria-label="場面へ移動"><a href="#flow">面談14場面</a><a href="#questions">質問対応12</a><a href="#payment">決済の注意</a><a href="#before">案内前の確認</a></nav>
+
+  <nav class="process" aria-label="面談14場面">
+    <a href="#talk-1" data-n="1">視聴確認</a><a href="#talk-2" data-n="2">続編</a><a href="#talk-3" data-n="3">冒頭動画</a><a href="#talk-4" data-n="4">問い</a><a href="#talk-5" data-n="5">市場</a><a href="#talk-6" data-n="6">3つの壁</a><a href="#talk-7" data-n="7">仕入れ</a><a href="#talk-8" data-n="8">実画面</a><a href="#talk-9" data-n="9">環境</a><a href="#talk-10" data-n="10">意思確認</a><a href="#talk-11" data-n="11">開始日</a><a href="#talk-12" data-n="12">プラン</a><a href="#talk-13" data-n="13">上位支援</a><a href="#talk-14" data-n="14">引継ぎ</a>
+  </nav>
+
+  <section id="flow" aria-labelledby="flow-title">
+    <div class="section-head"><div><h2 id="flow-title">面談の14場面</h2><p>抽象で伝える意図を決めてから、具体を話します。</p></div></div>
+    <div class="talk-grid">
+      <article class="talk-card filter-item" id="talk-1" data-search="視聴 感想 リアル密着 The Last 熱量">
+        <div class="talk-head"><span class="talk-num">1</span><h3>視聴状況と感想を聞く</h3></div>
+        <p class="intent"><b>伝える考え方</b>相手がどの文脈・熱量で来たかを先に知る。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「リアル密着企画はどこまで見ましたか？ The Lastを見て、率直にどうでしたか？」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 見ていない場面を前提に進めず、相手が知っている場面から話します。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=1221" target="_blank" rel="noreferrer">S3 20:21</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-2" data-search="企画 続編 挑戦 仲間 コンサル">
+        <div class="talk-head"><span class="talk-num">2</span><h3>企画の続編として位置づける</h3></div>
+        <p class="intent"><b>伝える考え方</b>単発の商品説明ではなく、視聴した挑戦の続きだと理解してもらう。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「動画で見ていただいた挑戦を、今度は参加者と一緒に進めるのが今回の企画です。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 感情だけで押さず、この後に仕組みと条件を具体的に説明します。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=1293" target="_blank" rel="noreferrer">S3 21:33</a><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=6780" target="_blank" rel="noreferrer">S3 1:53:00</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-3" data-search="冒頭動画 資金 時間 知識 経験 労力 全体像">
+        <div class="talk-head"><span class="talk-num">3</span><h3>冒頭動画で全体像を作る</h3></div>
+        <p class="intent"><b>伝える考え方</b>従来の副業にあった壁と、それを減らすための仕組みを先に示す。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「資金・時間・経験の壁をどう減らすのか。まず全体像を見ていただいて、あとで仕組みを順番に説明します。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 「全員必ず結果が出る」「稼げない穴がない」は使いません。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=1341" target="_blank" rel="noreferrer">S3 22:21</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-4" data-search="問い 回答 開示 トレーディングカード 参加感">
+        <div class="talk-head"><span class="talk-num">4</span><h3>問いを挟んで手法を開示</h3></div>
+        <p class="intent"><b>伝える考え方</b>答えを先に並べず、相手に考えてもらってから具体を開示する。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「動画の中で、何を扱っていたと思いますか？」<br>回答を受けて「実は、トレーディングカードだったんです。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 正解を急がず、相手の回答を一度受け止めます。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=1773" target="_blank" rel="noreferrer">S3 29:33</a><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=6876" target="_blank" rel="noreferrer">S3 1:54:36</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-5" data-search="市場 海外需要 第三者根拠 数値 3兆円 政府">
+        <div class="talk-head"><span class="talk-num">5</span><h3>市場は第三者根拠で示す</h3></div>
+        <p class="intent"><b>伝える考え方</b>個人の感想だけでなく、日本のカードの海外需要や商品の広さを確認できる資料で説明する。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「今回扱うのはトレーディングカードです。ポケモンだけでなく、遊戯王、ワンピース、ドラゴンボールなど複数のジャンルがあり、eBayを通して海外へ届けます。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 録画内の市場規模や制度の数値は未照合。一次資料なしで事実として話しません。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=503" target="_blank" rel="noreferrer">S1 8:23</a><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=1820" target="_blank" rel="noreferrer">S3 30:20</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-6" data-search="資金 時間 経験 壁 悩み 仕入れ リサーチ 梱包 発送">
+        <div class="talk-head"><span class="talk-num">6</span><h3>資金・時間・経験の壁を整理</h3></div>
+        <p class="intent"><b>伝える考え方</b>相手自身の悩みに当てはまるかを確認し、解決する対象を揃える。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「仕入れ資金、作業時間、経験の積み上げ。この3つの中で、今いちばん負担に感じるのはどれですか？」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 相手の答えを待ち、当てはまらない悩みまで決めつけません。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=1988" target="_blank" rel="noreferrer">S3 33:08</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-7" data-search="無在庫 売れてから仕入れ 在庫 元手 ノーリスク カード枠">
+        <div class="talk-head"><span class="talk-num">7</span><h3>売れてから仕入れる仕組み</h3></div>
+        <p class="intent"><b>伝える考え方</b>最初から大量在庫を持つ必要を減らせる点を、入金と仕入れの順で説明する。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「売れたことを確認してから仕入れるので、最初に大量の在庫を抱える方式とは資金の持ち方が違います。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 「元手0」「ノーリスク」と断定しません。仕入れ資金、カード枠、各種費用が必要な場合があります。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=670" target="_blank" rel="noreferrer">S1 11:10</a><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=2084" target="_blank" rel="noreferrer">S3 34:44</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-8" data-search="実画面 自動化 リサーチ 利益計算 出品 在庫 価格追従 実演">
+        <div class="talk-head"><span class="talk-num">8</span><h3>実画面で自動化範囲を見せる</h3></div>
+        <p class="intent"><b>伝える考え方</b>説明だけでなく、確認済みの実画面でどこまで動くかを具体化する。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「実際の画面を見てください。リサーチ、利益計算、出品可否、出品まで、この範囲が自動化されています。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 実演や検証をした範囲だけ話します。梱包・発送は代行の利用条件によります。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=1245" target="_blank" rel="noreferrer">S1 20:45</a><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=2276" target="_blank" rel="noreferrer">S3 37:56</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-9" data-search="一緒 環境 情報共有 売れ筋 実例 講師 参加者 買い占め 相場操作">
+        <div class="talk-head"><span class="talk-num">9</span><h3>一緒に取り組む価値を伝える</h3></div>
+        <p class="intent"><b>伝える考え方</b>情報共有、実例、講師への相談という環境の価値を具体化する。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「一人で調べ続けるだけでなく、売れ筋や実例を共有し、判断に迷ったら相談できる環境があります。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 買い占め、相場操作、価格つり上げを勧める話は使いません。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=1629" target="_blank" rel="noreferrer">S1 27:09</a><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=2491" target="_blank" rel="noreferrer">S3 41:31</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-10" data-search="YES 意思確認 やってみたい 参加 一緒">
+        <div class="talk-head"><span class="talk-num">10</span><h3>本人の意思を確認する</h3></div>
+        <p class="intent"><b>伝える考え方</b>説明を続ける前に、相手の気持ちを本人の言葉で聞く。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「ここまで聞いて、やってみたいと思いますか？ 一緒に進めていきたいですか？」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> YESを迫らず、迷いがある場合は理由を聞きます。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=2779" target="_blank" rel="noreferrer">S3 46:19</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-11" data-search="開始日 1月9日 1/9 準備期間 eBay アカウント 教材 キット">
+        <div class="talk-head"><span class="talk-num">11</span><h3>開始日と準備期間を先に伝える</h3></div>
+        <p class="intent"><b>伝える考え方</b>成約直後から自動化キットを使えるという誤解を防ぐ。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「キットの実稼働は2027年1月9日予定です。それまではアカウント作成、教材、初回準備を進めます。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> アカウント作成支援も1月9日以降の可能性。自分で作成できる人は先に進められる説明です。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=5055" target="_blank" rel="noreferrer">S1 1:24:15</a><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=2899" target="_blank" rel="noreferrer">S3 48:19</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-12" data-search="プラン 55 88 132 275 550 サポート 発送 対面 電話 運用代行">
+        <div class="talk-head"><span class="talk-num">12</span><h3>必要な支援差でプランを案内</h3></div>
+        <p class="intent"><b>伝える考え方</b>ニーズ・資金状況・経験を聞き、必要な相談と代行範囲の差で選ぶ。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「作業を自分で進めたいか、発送・相談・運用まで支援が必要かで、合うプランが変わります。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 架空の通常価格で比較しません。55万円のキット、回数・特典は更新契約書で確認します。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=2971" target="_blank" rel="noreferrer">S3 49:31</a><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=5606" target="_blank" rel="noreferrer">S3 1:33:26</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-13" data-search="上位 サポート 接触 個別相談 代行 AI 悩み 商品選定 結果保証">
+        <div class="talk-head"><span class="talk-num">13</span><h3>上位支援の価値を具体化</h3></div>
+        <p class="intent"><b>伝える考え方</b>講師との接触、相談、代行の差を本人の状況に結びつける。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「AIだけで判断しにくい商品選定や今の悩みを、どの頻度・方法で相談したいかで考えましょう。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 「結果が約束される」「何もしなくても利益」「必ず入るべき」は使いません。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=3857" target="_blank" rel="noreferrer">S3 1:04:17</a></div>
+      </article>
+
+      <article class="talk-card filter-item" id="talk-14" data-search="契約 決済 引継ぎ クローザー Zoom 担当 手続き">
+        <div class="talk-head"><span class="talk-num">14</span><h3>契約・決済担当へ引き継ぐ</h3></div>
+        <p class="intent"><b>伝える考え方</b>役割を分け、相手を待たせず、事実を引き継ぐ。</p>
+        <div class="script"><span class="script-label">録画趣旨からの整文例</span><p>「契約の締結を確認できました。この後の支払手続きは担当からご案内します。」</p><button class="copy" type="button" aria-label="例文をコピー">コピー</button></div>
+        <p class="caution"><b>注意</b> 決済担当は追加営業をゴリ押しせず、条件変更や迷いはクローザーへ戻します。</p>
+        <div class="sources"><a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=239" target="_blank" rel="noreferrer">S2 3:59</a><a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=4264" target="_blank" rel="noreferrer">S2 1:11:04</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="questions" aria-labelledby="questions-title">
+    <div class="section-head"><div><h2 id="questions-title">質問対応12項目</h2><p>答え方と、断定しない条件をセットで確認。</p></div></div>
+    <div class="qa-grid">
+      <details class="qa filter-item" data-search="PC パソコン iPad スマホ"><summary>PCは必要？</summary><div class="qa-body"><p class="answer">初期設定にはPCが必要です。設定後はスマホから指示できる場合があります。</p><p><b>条件:</b> iPadだけでは難しいという録画内説明。PCを準備します。</p><div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=2204" target="_blank" rel="noreferrer">S1 36:44</a></div></div></details>
+      <details class="qa filter-item" data-search="海外 在住 日本 仕入れ 発送"><summary>海外在住でもできる？</summary><div class="qa-body"><p class="answer">日本で仕入れ・発送できる体制が必要です。</p><p><b>条件:</b> 後の録画では、日本で仕入れできない人は対象外。正式条件を確認します。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=431" target="_blank" rel="noreferrer">S3 7:11</a></div></div></details>
+      <details class="qa filter-item" data-search="追加費用 AI 月額 eBay ランニングコスト"><summary>追加費用は？</summary><div class="qa-body"><p class="answer">商品代以外に、AI・eBay・発送などの継続費がかかる場合があります。</p><p><b>条件:</b> AI月約1.5〜1.6万円は録画時概算。現行料金を確認します。</p><div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=5438" target="_blank" rel="noreferrer">S1 1:30:38</a></div></div></details>
+      <details class="qa filter-item" data-search="発送代行 月3300 1件300 送料"><summary>発送代行費は？</summary><div class="qa-body"><p class="answer">録画内の最新説明は月3,300円、1件300円、送料別です。</p><p><b>条件:</b> 正式料金表を確認。既存代行の継続可、新規受付条件は別途確認。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=5462" target="_blank" rel="noreferrer">S3 1:31:02</a><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=6085" target="_blank" rel="noreferrer">S3 1:41:25</a></div></div></details>
+      <details class="qa filter-item" data-search="すぐ 結果 初月 利益 出品 評価"><summary>すぐ結果が出る？</summary><div class="qa-body"><p class="answer">準備状況、評価、出品枠、出品量によって変わります。</p><p><b>条件:</b> 初月利益や達成時期を約束しません。</p><div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=3546" target="_blank" rel="noreferrer">S1 59:06</a></div></div></details>
+      <details class="qa filter-item" data-search="参加者 増えた 売れない 競争 市場"><summary>参加者が増えたら売れない？</summary><div class="qa-body"><p class="answer">商品種類の広さや、共有できる情報が増える面があります。</p><p><b>条件:</b> 個別商品の競争・流動性はあります。全員同じ利益とは言いません。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=575" target="_blank" rel="noreferrer">S3 9:35</a></div></div></details>
+      <details class="qa filter-item" data-search="既存 eBay 経験者 自動化 効率化 別アカウント"><summary>既存eBay経験者にも必要？</summary><div class="qa-body"><p class="answer">現行作業の自動化・効率化に使えるという説明です。</p><p><b>条件:</b> 他ジャンルへの応用や別アカウントは個別条件を確認します。</p><div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=3953" target="_blank" rel="noreferrer">S1 1:05:53</a></div></div></details>
+      <details class="qa filter-item" data-search="垢BAN アカウント停止 API 規約"><summary>アカウント停止は？</summary><div class="qa-body"><p class="answer">録画では正式API等、規約に沿う設計という説明です。</p><p><b>条件:</b> 「停止は絶対ない」と断定せず、現行規約と運用条件を確認します。</p><div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=2132" target="_blank" rel="noreferrer">S1 35:32</a></div></div></details>
+      <details class="qa filter-item" data-search="2027年 1月9日 1/9 なぜ 準備 教材 アカウント"><summary>2027年1月9日まで使えないのはなぜ？</summary><div class="qa-body"><p class="answer">教材、アカウント、初回準備を揃えて開始する期間です。</p><p><b>条件:</b> 成約直後からキットが動くとは案内しません。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=2899" target="_blank" rel="noreferrer">S3 48:19</a></div></div></details>
+      <details class="qa filter-item" data-search="自動化 サポート 不要 人 判断 フォローアップ"><summary>自動化なら支援はいらない？</summary><div class="qa-body"><p class="answer">出品優先度、売れ筋、商品共有、本人の状況は人の判断が残ります。</p><p><b>条件:</b> フォローアップでは現在の悩みや商品判断を相談する説明です。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=5103" target="_blank" rel="noreferrer">S3 1:25:03</a></div></div></details>
+      <details class="qa filter-item" data-search="分割 カード 振込 信販 クレカ"><summary>分割できる？</summary><div class="qa-body"><p class="answer">カード、振込、信販の選択肢があります。</p><p><b>条件:</b> カード枠、会社、審査、プラン金額で異なります。審査があります。</p><div class="sources"><a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=527" target="_blank" rel="noreferrer">S2 8:47</a></div></div></details>
+      <details class="qa filter-item" data-search="信販 通る 審査 正しい情報"><summary>信販は通る？</summary><div class="qa-body"><p class="answer">申込条件を満たす場合に、審査を受ける支払手段です。</p><p><b>条件:</b> 通過を約束しません。本人が正しい情報で申請します。</p><div class="sources"><a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=4360" target="_blank" rel="noreferrer">S2 1:12:40</a></div></div></details>
+    </div>
+  </section>
+
+  <section id="payment" aria-labelledby="payment-title">
+    <div class="section-head"><div><h2 id="payment-title">決済で守ること</h2><p>顧客への説明と、社内の受け渡しを混ぜない。</p></div></div>
+    <div class="pay-list">
+      <div class="pay-item filter-item" data-search="契約 締結 クローザー"><strong>契約締結はクローザー</strong>決済担当へ渡す前に締結を確認。<a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=335" target="_blank" rel="noreferrer">S2 5:35</a></div>
+      <div class="pay-item filter-item" data-search="カード 振込 信販 優先"><strong>カード・振込を優先</strong>信販は必要な場合の支払手段。<a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=5103" target="_blank" rel="noreferrer">S2 1:25:03</a></div>
+      <div class="pay-item filter-item" data-search="年収 預貯金 副収入 虚偽 事実"><strong>申込情報は事実どおり</strong>年収・預貯金・副収入を作らない。<a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=2635" target="_blank" rel="noreferrer">S2 43:55</a></div>
+      <div class="pay-item filter-item" data-search="考えたい 条件変更 クローザー 戻す"><strong>迷いはクローザーへ戻す</strong>考えたい、条件変更は事実を共有。<a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=4264" target="_blank" rel="noreferrer">S2 1:11:04</a></div>
+      <div class="pay-item filter-item" data-search="審査 結果 電話 追跡"><strong>審査と手続きを追跡</strong>自動通知だけに頼らず、当日夜か翌日に確認。<a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=4815" target="_blank" rel="noreferrer">S2 1:20:15</a></div>
+      <div class="pay-item filter-item" data-search="新規カード 発行 目的 本人意思"><strong>カード発行は透明に</strong>目的と本人意思を明確にし、記録回避を目的にしない。<a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=5486" target="_blank" rel="noreferrer">S2 1:31:26</a></div>
+    </div>
+  </section>
+
+  <details class="before" id="before">
+    <summary>案内前に確認すること</summary>
+    <div class="before-grid">
+      <div class="before-item filter-item" data-search="架空 実績 15万円 履歴"><strong>実績画面・金額</strong><p>本人が利用・達成した証拠のない実績は使いません。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=6493" target="_blank" rel="noreferrer">S3 1:48:13</a></div></div>
+      <div class="before-item filter-item" data-search="未体験 私もやっています 検証 実演"><strong>自分の体験として話す範囲</strong><p>実際に確認・利用した範囲だけ話します。「運営側で検証」も裏付けがある場合だけ。</p><div class="sources"><a class="source" href="https://www.loom.com/share/ffa4d8d9550c4e5cb1caa11fef2b45c9?t=5654" target="_blank" rel="noreferrer">S1 1:34:14</a></div></div>
+      <div class="before-item filter-item" data-search="結果保証 必ず 全員 同じ利益"><strong>結果保証</strong><p>全員、必ず、同じ結果、月○万円などの保証表現は使いません。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=1389" target="_blank" rel="noreferrer">S3 23:09</a></div></div>
+      <div class="before-item filter-item" data-search="市場操作 買い占め 合法インサイダー 価格"><strong>市場操作につながる話</strong><p>買い占め、価格つり上げ、相場操作を推奨するトークにしません。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=5271" target="_blank" rel="noreferrer">S3 1:27:51</a></div></div>
+      <div class="before-item filter-item" data-search="アップグレード 可能 再契約 チャット"><strong>アップグレード</strong><p>不可と案内しません。録画では可能、新しいチャット作成と再契約が必要という結論です。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=5343" target="_blank" rel="noreferrer">S3 1:29:03</a></div></div>
+      <div class="before-item filter-item" data-search="記録 口頭 カード 発行 証跡"><strong>証跡を避ける案内</strong><p>記録を残さない目的で口頭だけにする手順は採用しません。</p><div class="sources"><a class="source" href="https://www.loom.com/share/9aae57cc094a4130a439f18eded6c807?t=5486" target="_blank" rel="noreferrer">S2 1:31:26</a></div></div>
+      <div class="before-item filter-item" data-search="解約 ツール 停止 制限 未確定"><strong>解約後のツール</strong><p>停止・制限は検討中の発言。正式仕様と契約条項が確認できるまで断定しません。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=5942" target="_blank" rel="noreferrer">S3 1:39:02</a></div></div>
+      <div class="before-item filter-item" data-search="契約書 資料 回数 特典 不一致"><strong>契約書と資料の差</strong><p>回数・特典の不一致が録画中に発覚。修正後の正式版を照合します。</p><div class="sources"><a class="source" href="https://www.loom.com/share/3611ea2485624bbdb0938251a75f0f8f?t=5606" target="_blank" rel="noreferrer">S3 1:33:26</a></div></div>
+    </div>
+  </details>
+
+  <div class="empty" id="empty">一致する項目がありません。検索語を短くしてみてください。</div>
+
+  <footer class="footnote">
+    <p>このページは2026年12月17日・18日・20日のLoom文字起こしを整理した営業用メモです。ASR誤記を含む可能性があります。</p>
+    <p>具体的な条件は現行契約書・正式資料を正とし、確認できない内容は「確認して返します」と伝えてください。</p>
+  </footer>
+</main>
+
+<script>
+(()=>{
+  const search=document.getElementById('search');
+  const items=[...document.querySelectorAll('.filter-item')];
+  const result=document.getElementById('result');
+  const empty=document.getElementById('empty');
+  const copyStatus=document.getElementById('copyStatus');
+  const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+  const apply=()=>{
+    const q=normalize(search.value);
+    let shown=0;
+    items.forEach(item=>{const hit=!q||normalize((item.dataset.search||'')+' '+item.textContent).includes(q);item.classList.toggle('hidden',!hit);if(hit)shown++});
+    result.textContent=q?`${shown}件が一致`:'全項目を表示中';empty.classList.toggle('show',shown===0);
+    if(q){document.querySelectorAll('.qa').forEach(d=>{if(!d.classList.contains('hidden'))d.open=true});document.getElementById('before').open=true}
+  };
+  search.addEventListener('input',apply);
+  document.querySelectorAll('.scene-nav a,.process a').forEach(link=>link.addEventListener('click',event=>{
+    const target=document.querySelector(link.getAttribute('href'));
+    if(!target)return;
+    event.preventDefault();
+    search.value='';
+    apply();
+    if(target.matches('details'))target.open=true;
+    requestAnimationFrame(()=>target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}));
+  }));
+  document.querySelectorAll('.copy').forEach(btn=>btn.addEventListener('click',async()=>{
+    const text=btn.closest('.script').querySelector('p').innerText;
+    let copied=false;
+    if(navigator.clipboard&&navigator.clipboard.writeText){try{await navigator.clipboard.writeText(text);copied=true}catch(e){copied=false}}
+    if(!copied){const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();try{copied=document.execCommand('copy')}catch(e){copied=false}area.remove()}
+    const old=btn.textContent;
+    if(copied){btn.textContent='完了';btn.classList.add('done');copyStatus.textContent='例文をコピーしました。'}
+    else{const paragraph=btn.closest('.script').querySelector('p');const range=document.createRange();range.selectNodeContents(paragraph);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);btn.textContent='選択済み';copyStatus.textContent='自動コピーができなかったため例文を選択しました。手動でコピーしてください。'}
+    setTimeout(()=>{btn.textContent=old;btn.classList.remove('done')},1800);
+  }));
+})();
+</script>
+</body>
+</html>
